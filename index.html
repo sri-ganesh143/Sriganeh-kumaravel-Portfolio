@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sriganesh Kumaravel — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="bg-grid"></div>
+    <div class="progress-bar" id="progressBar"></div>
+
+    <div class="topbar">
+        <div class="brand"><span class="dot"></span> Sriganesh Kumaravel<span style="color:var(--text-dim)">.dev</span>
+        </div>
+        <div class="topbar-theme">
+            <div class="theme-toggle" id="themeToggleMobile">
+                <button data-mode="light" title="Light">☀</button>
+                <button data-mode="dark" title="Dark">☾</button>
+                <button data-mode="system" title="System">◐</button>
+            </div>
+            <div class="burger" id="burger"><span></span><span></span><span></span></div>
+        </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav">
+        <a href="#overview" data-nav>overview</a>
+        <a href="#skills" data-nav>skills</a>
+        <a href="#projects" data-nav>projects</a>
+        <a href="#education" data-nav>education</a>
+        <a href="#certifications" data-nav>certifications</a>
+        <a href="#contact" data-nav>contact</a>
+    </nav>
+
+    <div class="shell">
+        <aside class="sidebar">
+            <!-- ⬇⬇ Replace "photo.jpg" below with your image filename (keep it in the same folder as this HTML file) -->
+            <div class="avatar-wrap">
+                <img src="ganesh.jpeg" alt="Sriganesh K"
+                    onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22100%22 height=%22100%22><rect width=%22100%22 height=%22100%22 fill=%22%23131F35%22/><text x=%2250%25%22 y=%2255%25%22 font-family=%22monospace%22 font-size=%2230%22 fill=%22%235EEAD4%22 text-anchor=%22middle%22>SK</text></svg>'">
+            </div>
+
+            <div class="brand"><span class="dot"></span> sriganesh kumaravel<span
+                    style="color:var(--text-dim)">.dev</span></div>
+            <div class="brand-sub">// aspiring software developer</div>
+
+            <div class="cmdk-trigger" id="cmdkTrigger">
+                <span>Jump to…</span>
+                <kbd>/</kbd>
+            </div>
+
+            <nav class="nav">
+                <a href="#overview" data-nav><span class="idx">01</span>overview</a>
+                <a href="#skills" data-nav><span class="idx">02</span>skills</a>
+                <a href="#projects" data-nav><span class="idx">03</span>projects</a>
+                <a href="#education" data-nav><span class="idx">04</span>education</a>
+                <a href="#certifications" data-nav><span class="idx">05</span>certifications</a>
+                <a href="#contact" data-nav><span class="idx">06</span>contact</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="theme-toggle" id="themeToggle">
+                    <button data-mode="light" title="Light">☀</button>
+                    <button data-mode="dark" title="Dark">☾</button>
+                    <button data-mode="system" title="System">◐</button>
+                </div>
+                <div class="social-row">
+                    <a href="https://github.com/sri-ganesh143" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://linkedin.com/in/sriganesh-k-9185ba325" target="_blank" rel="noopener">LinkedIn</a>
+                </div>
+                <div class="status"><span class="pulse"></span> open to opportunities</div>
+            </div>
+        </aside>
+
+        <main class="main">
+
+            <section id="overview">
+                <div class="eyebrow">whoami</div>
+
+                <div class="reveal"
+                    style="display:flex; align-items:center; gap:20px; margin-bottom:22px; flex-wrap:wrap;">
+                    <!-- ⬇⬇ Replace "photo.jpg" below with your image filename -->
+                    <div class="avatar-hero">
+                        <img src="ganesh.jpeg" alt="Sriganesh K"
+                            onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22100%22 height=%22100%22><rect width=%22100%22 height=%22100%22 fill=%22%23131F35%22/><text x=%2250%25%22 y=%2255%25%22 font-family=%22monospace%22 font-size=%2230%22 fill=%22%235EEAD4%22 text-anchor=%22middle%22>SK</text></svg>'">
+                    </div>
+                    <div>
+                        <div style="font-size:20px; font-weight:800;">Sriganesh Kumaravel</div>
+                        <div style="font-family:var(--mono); font-size:13px; color:var(--text-dim); margin-top:4px;">
+                            Aspiring Software Developer · Data Analysis Enthusiast</div>
+                    </div>
+                </div>
+
+                <div class="terminal reveal">
+                    <div class="term-head">
+                        <span class="tdot"></span><span class="tdot"></span><span class="tdot"></span>
+                        <span class="term-title">sriganesh@portfolio</span>
+                    </div>
+                    <div class="term-body">
+                        <div class="term-line"><span class="prompt">$</span>whoami</div>
+                        <div class="term-out" id="typeOut"></div>
+                    </div>
+                </div>
+
+                <div class="hero-meta reveal">
+                    <div class="meta-chip">📍 <b>B.Tech IT</b> · Sri Manakula Vinayagar Engineering College</div>
+                    <div class="meta-chip">🎓 CGPA <b>8.87</b></div>
+                    <div class="meta-chip">✉️ <b>sriganeshkumaravel2006@gmail.com</b></div>
+                </div>
+
+                <div class="cta-row reveal">
+                    <a href="#projects" class="btn btn-primary">View projects →</a>
+                    <a href="#contact" class="btn btn-ghost">Get in touch</a>
+                </div>
+            </section>
+
+            <section id="skills">
+                <div class="eyebrow">02 — stack</div>
+                <h2 class="title reveal">Technical skills</h2>
+
+                <div class="reveal">
+                    <div class="skill-group">
+                        <h3>Languages</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Python</span><span class="tag">C</span><span class="tag">C++</span>
+                            <span class="tag">Java</span><span class="tag">VBA</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Frontend</h3>
+                        <div class="skill-tags">
+                            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+                            <span class="tag">Bootstrap</span><span class="tag">React JS</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Backend & Data</h3>
+                        <div class="skill-tags">
+                            <span class="tag">MySQL</span><span class="tag">SQL</span><span class="tag">MongoDB</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Frameworks</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Django</span><span class="tag">Flask</span><span class="tag">Spring
+                                Boot</span><span class="tag">Tkinter</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h3>AI/ML & Tools</h3>
+                        <div class="skill-tags">
+                            <span class="tag">TensorFlow</span><span class="tag">Power BI</span><span class="tag">Excel
+                                (Advanced)</span>
+                            <span class="tag">GitHub</span><span class="tag">VS Code</span><span
+                                class="tag">XAMPP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-bars reveal" id="skillBars">
+                    <div class="bar-item">
+                        <div class="bar-label"><b>Python</b><span>Core</span></div>
+                        <div class="bar-track">
+                            <div class="bar-fill" data-w="90"></div>
+                        </div>
+                    </div>
+                    <div class="bar-item">
+                        <div class="bar-label"><b>Full-Stack Dev</b><span>Core</span></div>
+                        <div class="bar-track">
+                            <div class="bar-fill" data-w="85"></div>
+                        </div>
+                    </div>
+                    <div class="bar-item">
+                        <div class="bar-label"><b>SQL / Databases</b><span>Strong</span></div>
+                        <div class="bar-track">
+                            <div class="bar-fill" data-w="82"></div>
+                        </div>
+                    </div>
+                    <div class="bar-item">
+                        <div class="bar-label"><b>Data Analysis</b><span>Strong</span></div>
+                        <div class="bar-track">
+                            <div class="bar-fill" data-w="80"></div>
+                        </div>
+                    </div>
+                    <div class="bar-item">
+                        <div class="bar-label"><b>React JS</b><span>Working</span></div>
+                        <div class="bar-track">
+                            <div class="bar-fill" data-w="70"></div>
+                        </div>
+                    </div>
+                    <div class="bar-item">
+                        <div class="bar-label"><b>Power BI</b><span>Working</span></div>
+                        <div class="bar-track">
+                            <div class="bar-fill" data-w="72"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects">
+                <div class="eyebrow">03 — build log</div>
+                <h2 class="title reveal">Projects</h2>
+
+                <div class="projects reveal">
+                    <div class="project open">
+                        <div class="project-head" data-toggle>
+                            <div class="project-name"><span class="file-icon">▸</span> expense_tracker.py</div>
+                            <div class="project-chevron">›</div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-body-inner">
+                                <ul>
+                                    <li>Personal expense tracker to log income, expenses, and budgets, with interactive
+                                        financial dashboards.</li>
+                                    <li>AI-generated daily/monthly reports with automatic bill generation.</li>
+                                    <li>Accessibility-first: voice assistance and text-to-speech support for visually
+                                        challenged users.</li>
+                                </ul>
+                                <div class="stack-row">
+                                    <span class="stack-chip">Python</span><span class="stack-chip">SQL</span>
+                                    <span class="stack-chip">HTML</span><span class="stack-chip">CSS</span><span
+                                        class="stack-chip">JavaScript</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project">
+                        <div class="project-head" data-toggle>
+                            <div class="project-name"><span class="file-icon">▸</span> sentiment_dashboard.pbix</div>
+                            <div class="project-chevron">›</div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-body-inner">
+                                <ul>
+                                    <li>Analyzed social media comments to classify sentiment as positive, negative, or
+                                        neutral and surface trending topics.</li>
+                                    <li>Built interactive Power BI dashboards visualizing sentiment trends and user
+                                        engagement for data-driven decisions.</li>
+                                </ul>
+                                <div class="stack-row">
+                                    <span class="stack-chip">Python</span><span class="stack-chip">SQL</span><span
+                                        class="stack-chip">Power BI</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="education">
+                <div class="eyebrow">04 — background</div>
+                <h2 class="title reveal">Education</h2>
+                <div class="reveal">
+                    <div class="edu-card">
+                        <div>
+                            <div class="edu-name">B.Tech, Information Technology</div>
+                            <div class="edu-sub">Sri Manakula Vinayagar Engineering College</div>
+                        </div>
+                        <div class="edu-score">CGPA 8.87</div>
+                    </div>
+                    <div class="edu-card">
+                        <div>
+                            <div class="edu-name">Honours Diploma in Full-Stack Developer (HDFD)</div>
+                            <div class="edu-sub">CSC Institution</div>
+                        </div>
+                        <div class="edu-score">1 Year</div>
+                    </div>
+                    <div class="edu-card">
+                        <div>
+                            <div class="edu-name">Higher Secondary Certificate (HSC)</div>
+                            <div class="edu-sub">Seventh Day Adventist Higher Secondary School</div>
+                        </div>
+                        <div class="edu-score">78.2</div>
+                    </div>
+                    <div class="edu-card">
+                        <div>
+                            <div class="edu-name">SSLC</div>
+                            <div class="edu-sub">Seventh Day Adventist Higher Secondary School</div>
+                        </div>
+                        <div class="edu-score">80.1</div>
+                    </div>
+
+                    <div style="margin-top:28px;">
+                        <h3
+                            style="font-family:var(--mono); font-size:12px; color:var(--text-dim); letter-spacing:1px; text-transform:uppercase; margin-bottom:12px;">
+                            Achievements</h3>
+                        <div class="ach-item">Teaching work experience at CSC Institution — 1 year</div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="certifications">
+                <div class="eyebrow">05 — verified</div>
+                <h2 class="title reveal">Certifications</h2>
+                <div class="cert-grid reveal">
+                    <div class="cert-item" data-proof="aws.jpg">
+                        <span class="check">✓</span>
+                        <span class="cert-label">AWS Cloud Foundation</span>
+                        <button class="proof-btn" data-view-proof title="View certificate">View proof</button>
+                    </div>
+                    <div class="cert-item" data-proof="DBMSc.png"> <span class="check">✓</span>
+                        <span class="cert-label">Database Management System — Infosys Springboard</span>
+                        <button class="proof-btn" data-view-proof title="View certificate">View proof</button>
+                    </div>
+                    <div class="cert-item" data-proof="mongodb.jpg">
+                        <span class="check">✓</span>
+                        <span class="cert-label">MongoDB Basics</span>
+                        <button class="proof-btn" data-view-proof title="View certificate">View proof</button>
+                    </div>
+                    <div class="cert-item" data-proof="nwtc.jpg">
+                        <span class="check">✓</span>
+                        <span class="cert-label">Networking and Web Technology — Infosys Springboard</span>
+                        <button class="proof-btn" data-view-proof title="View certificate">View proof</button>
+                    </div>
+                    <div class="cert-item" data-proof="CCNAC_page-0001.jpg">
+                        <span class="check">✓</span>
+                        <span class="cert-label">CCNA Certification</span>
+                        <button class="proof-btn" data-view-proof title="View certificate">View proof</button>
+                    </div>
+                    <div class="cert-item" data-proof="new2.jpeg">
+                        <span class="check">✓</span>
+                        <span class="cert-label">Honours Diploma in Full-Stack Developer (HDFD)</span>
+                        <button class="proof-btn" data-view-proof title="View certificate">View proof</button>
+                    </div>
+                    <div class="cert-item" data-proof="new1.jpg">
+                        <span class="check">✓</span>
+                        <span class="cert-label">React js-Web Development</span>
+                        <button class="proof-btn" data-view-proof title="View certificate">View proof</button>
+                    </div>
+                </div>
+            </section>
+
+            <div class="proof-overlay" id="proofOverlay">
+                <div class="proof-box">
+                    <div class="proof-head">
+                        <span class="proof-title" id="proofTitle">Certificate</span>
+                        <button class="proof-close" id="proofClose" title="Close">✕</button>
+                    </div>
+                    <div class="proof-body" id="proofBody">
+                        <!-- certificate image/PDF or fallback message injected here -->
+                    </div>
+                </div>
+            </div>
+
+            <section id="contact">
+                <div class="eyebrow">06 — reach out</div>
+                <h2 class="title reveal">Contact</h2>
+                <div class="contact-card reveal">
+                    <h3>Let's build something.</h3>
+                    <p>Open to internships and entry-level software / data roles. Reach out by email or connect on
+                        GitHub and LinkedIn.</p>
+                    <div class="contact-links">
+                        <span class="copy-btn" data-copy="sriganeshkumaravel2006@gmail.com">
+                            <a href="mailto:sriganeshkumaravel2006@gmail.com">✉ sriganeshkumaravel2006@gmail.com</a>
+                            <span class="copied-tag">Copied!</span>
+                        </span>
+                        <span class="copy-btn" data-copy="9363926286">
+                            <a href="tel:9363926286">☎ 9363926286</a>
+                            <span class="copied-tag">Copied!</span>
+                        </span>
+                        <a href="https://github.com/sri-ganesh143" target="_blank" rel="noopener">GitHub ↗</a>
+                        <a href="https://linkedin.com/in/sriganesh-k-9185ba325" target="_blank" rel="noopener">LinkedIn
+                            ↗</a>
+                    </div>
+                </div>
+            </section>
+
+            <footer>© 2026 Sriganesh Kumaravel</footer>
+        </main>
+    </div>
+
+    <div class="to-top" id="toTop" title="Back to top">↑</div>
+
+    <div class="cmdk-overlay" id="cmdkOverlay">
+        <div class="cmdk-box">
+            <div class="cmdk-input-row">
+                <span class="prompt">/</span>
+                <input type="text" id="cmdkInput" placeholder="Type a section name…" autocomplete="off">
+                <span class="cmdk-esc">esc</span>
+            </div>
+            <div class="cmdk-list" id="cmdkList"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
